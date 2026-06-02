@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+logs/
+# Environment variables
+*.env
+
+# IDE/Editor specific
+.idea/
+.vscode/
+*.swp
+*.swo
+migrate.ts
+# OS specific
+.DS_Store
+
+# Logs
+*.log
+
+# Build/Distribution
+dist/
+coverage/
+
+# Temporary files
+tmp/
+temp/
+
+# Package files
+package-lock.json
+yarn.lock
+
+nerve.js
+nim.sql
+
+.snapshot-postgres.json
+src/migrations/.snapshot-postgres.json
+
+temp-*
